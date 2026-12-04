@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ágatha Santos — Loja</title>
+<meta name="description" content="Artigos religiosos e vestuário católico: terços, imagens, crucifixos, bíblias, camisetas, moletons e véus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="Ágatha Santos, início">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 3h4v8h8v4h-8v14h-4V15H6v-4h8z"/></svg>
+    <span>Ágatha Santos</span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#loja" data-go="religiosos">Artigos religiosos</a>
+    <a href="#loja" data-go="vestuario">Vestuário</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#ajuda">Ajuda</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" id="favBtn" aria-label="Favoritos">
+      <svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>
+      <b id="favCount" hidden>0</b>
+    </button>
+    <button class="icon-btn" id="cartBtn" aria-label="Abrir carrinho">
+      <svg viewBox="0 0 24 24"><path d="M5 7h14l-1.2 12.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9zM9 7a3 3 0 0 1 6 0"/></svg>
+      <b id="cartCount" hidden>0</b>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero band" id="inicio">
+    <div class="hero-text">
+      <h1>Fé que se carrega no peito e se veste no dia a dia</h1>
+      <p>Terços, imagens sacras, crucifixos e livros de oração ao lado de camisetas, moletons e véus feitos para quem vive a fé com alegria.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#loja" data-go="religiosos">Ver artigos religiosos</a>
+        <a class="btn ghost" href="#loja" data-go="vestuario">Ver vestuário</a>
+      </div>
+      <ul class="perks">
+        <li><strong>Frete grátis</strong> acima de R$ 199</li>
+        <li><strong>5% de desconto</strong> no Pix</li>
+        <li><strong>Até 6×</strong> sem juros</li>
+      </ul>
+    </div>
+    <figure class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 400 440" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f63d6"/><stop offset="1" stop-color="#1b2f86"/></linearGradient>
+          <radialGradient id="halo" cx=".5" cy=".42" r=".5"><stop offset="0" stop-color="#fff6d6" stop-opacity=".95"/><stop offset=".55" stop-color="#ffe7a3" stop-opacity=".35"/><stop offset="1" stop-color="#ffe7a3" stop-opacity="0"/></radialGradient>
+          <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9d2c7"/><stop offset=".5" stop-color="#f4f0ea"/><stop offset="1" stop-color="#c9c1b4"/></linearGradient>
+          <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset="1" stop-color="#f2a23a"/></linearGradient>
+          <clipPath id="arch"><path d="M80 420V170a120 120 0 0 1 240 0v250z"/></clipPath>
+        </defs>
+        <path d="M58 430V168a142 142 0 0 1 284 0v262z" fill="url(#stone)"/>
+        <g clip-path="url(#arch)">
+          <rect x="60" y="40" width="280" height="400" fill="url(#sky)"/>
+          <g fill="none" stroke="#0f1c57" stroke-width="5" opacity=".9">
+            <path d="M200 40v400M80 250h240M80 330h240"/>
+            <path d="M80 170 200 250 320 170M80 330 200 250 320 330"/>
+          </g>
+          <g opacity=".55">
+            <path d="M84 254h112v72H84z" fill="#d64f6b"/>
+            <path d="M204 254h112v72H204z" fill="#d64f6b"/>
+            <path d="M84 334h112v90H84z" fill="#2a8a7a"/>
+            <path d="M204 334h112v90H204z" fill="#e2b93b"/>
+          </g>
+          <circle cx="200" cy="190" r="150" fill="url(#halo)"/>
+          <g class="rays" stroke="#fff6d6" stroke-width="3" opacity=".5">
+            <path d="M200 190 200 60M200 190 290 95M200 190 110 95M200 190 330 175M200 190 70 175"/>
+          </g>
+          <path d="M188 120h24v52h40v24h-40v80h-24v-80h-40v-24h40z" fill="#fffaf0" stroke="#c9a227" stroke-width="3"/>
+        </g>
+        <path d="M80 420V170a120 120 0 0 1 240 0v250" fill="none" stroke="#b8ad9c" stroke-width="6"/>
+        <rect x="40" y="410" width="320" height="24" rx="4" fill="#a8998a"/>
+        <rect x="40" y="410" width="320" height="6" rx="3" fill="#cfc4b6"/>
+        <g>
+          <rect x="112" y="350" width="22" height="60" rx="3" fill="#fbf6ec"/><rect x="112" y="350" width="6" height="60" fill="#e6dccb"/>
+          <path class="flick" d="M123 322c8 10 8 20 0 26-8-6-8-16 0-26z" fill="url(#flame)"/>
+          <rect x="266" y="364" width="22" height="46" rx="3" fill="#fbf6ec"/><rect x="266" y="364" width="6" height="46" fill="#e6dccb"/>
+          <path class="flick d2" d="M277 336c8 10 8 20 0 26-8-6-8-16 0-26z" fill="url(#flame)"/>
+        </g>
+        <g fill="none" stroke="#7a4b2a" stroke-width="2">
+          <path d="M150 410c-6-30 10-52 50-52s56 22 50 52"/>
+        </g>
+        <g fill="#8a5a33">
+          <circle cx="152" cy="392" r="4"/><circle cx="158" cy="378" r="4"/><circle cx="168" cy="367" r="4"/><circle cx="182" cy="361" r="4"/><circle cx="218" cy="361" r="4"/><circle cx="232" cy="367" r="4"/><circle cx="242" cy="378" r="4"/><circle cx="248" cy="392" r="4"/>
+          <circle cx="200" cy="358" r="5"/>
+        </g>
+      </svg>
+    </figure>
+  </section>
+
+  <section class="cats band" aria-label="Categorias">
+    <div class="cat-row" id="catTiles"></div>
+  </section>
+
+  <section class="shop band" id="loja">
+    <div class="shop-head">
+      <h2 id="shopTitle">Todos os produtos</h2>
+      <div class="filters">
+        <label class="search">
+          <span class="sr">Buscar</span>
+          <input id="q" type="search" placeholder="Buscar terço, camiseta, São Bento…" autocomplete="off">
+        </label>
+        <label>
+          <span class="sr">Ordenar</span>
+          <select id="sort">
+            <option value="rel">Mais relevantes</option>
+            <option value="asc">Menor preço</option>
+            <option value="desc">Maior preço</option>
+            <option value="az">Nome (A–Z)</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="tablist" aria-label="Filtrar por categoria"></div>
+    <p class="count" id="count"></p>
+    <div class="grid" id="grid"></div>
+    <p class="note">Loja de demonstração: produtos, preços e estoque são exemplos.</p>
+  </section>
+
+  <section class="about band" id="sobre">
+    <div class="about-inner">
+      <h2>Feito com cuidado, escolhido com oração</h2>
+      <p>A Ágatha Santos reúne artigos para a sua devoção e roupas que expressam a sua fé. Cada imagem e terço é conferido peça por peça antes do envio, e as estampas do vestuário são impressas em algodão de boa gramatura, pensadas para durar.</p>
+      <div class="pillars">
+        <div><h3>Embalagem para presente</h3><p>Escolha no carrinho e enviamos com cartão e mensagem escrita à mão.</p></div>
+        <div><h3>Trocas em 30 dias</h3><p>Tamanho não serviu? A primeira troca de vestuário é por nossa conta.</p></div>
+        <div><h3>Bênção das peças</h3><p>Se desejar, as peças podem ser abençoadas pelo pároco antes do envio.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="help band" id="ajuda">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Qual o prazo de entrega?</summary><p>Postamos em até 2 dias úteis após a confirmação do pagamento. O prazo dos Correios aparece no checkout, conforme o seu CEP.</p></details>
+    <details><summary>Como escolher o tamanho da camiseta?</summary><p>Nossas camisetas seguem a modelagem tradicional: P (largura 50 cm), M (53 cm), G (56 cm), GG (60 cm). Na dúvida entre dois tamanhos, prefira o maior.</p></details>
+    <details><summary>Quais formas de pagamento vocês aceitam?</summary><p>Pix com 5% de desconto, cartão de crédito em até 6× sem juros e boleto bancário.</p></details>
+    <details><summary>As imagens são de resina ou gesso?</summary><p>As imagens desta loja são de resina com pintura à mão, mais resistentes a quedas do que o gesso. O material de cada peça está na descrição.</p></details>
+  </section>
+</main>
+
+<footer class="foot band">
+  <div class="foot-grid">
+    <div>
+      <p class="brand-foot">Ágatha Santos</p>
+      <p>Artigos religiosos e vestuário católico.</p>
+    </div>
+    <form id="news" class="news">
+      <label for="newsEmail">Receba novidades e datas litúrgicas</label>
+      <div class="news-row"><input id="newsEmail" type="email" required placeholder="seu@email.com"><button class="btn primary" type="submit">Assinar</button></div>
+      <p id="newsMsg" class="news-msg" role="status"></p>
+    </form>
+  </div>
+  <p class="copy">© <span id="year"></span> Ágatha Santos · “Tudo posso naquele que me fortalece.” (Fl 4,13)</p>
+</footer>
+
+<!-- Carrinho -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Carrinho" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>Seu carrinho</h2>
+    <button class="icon-btn" data-close aria-label="Fechar carrinho"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="ship" id="ship"></div>
+  <ul class="lines" id="lines"></ul>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+
+<!-- Produto / checkout -->
+<dialog id="modal" class="modal"><div id="modalBody"></div></dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
